@@ -1,0 +1,18 @@
+
+
+heroku login
+
+heroku open
+
+heroku ps
+
+heroku local web
+
+git add .
+
+git commit -m "Title" -m "Description"
+
+git log --pretty=onelin
+
+git push heroku master
+

@@ -1,0 +1,125 @@
+<html>
+	<head>
+		<title>Server</title>
+		<link rel="stylesheet" type="text/css" href="styles.css">
+		<link rel="icon" type="image/x-icon" href="/img/favicon/favicon.ico">
+		<link rel="shortcut icon" type="image/png" href="/img/favicon/favicon-16x16.png">
+		<link rel='shortcut icon' type='image/x-icon' href="/img/favicon/favicon-16x16.png">
+		<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png">
+		<link rel="manifest" href="/img/favicon/site.webmanifest">
+		<link rel="mask-icon" href="/img/favicon/safari-pinned-tab.svg" color="#5bbad5">
+		<meta name="msapplication-TileColor" content="#da532c">
+		<meta name="theme-color" content="#ffffff">
+	</head>
+	<body bgcolor=white>
+		<div id="landing-screen">
+			<h3>Simple prototype (strategy) game hosted on Heroku and running on Node JS</h3>
+			<div id="login-section">
+				<label for="login-name">Enter your player name:</label>
+				<br/>
+				<input type="text" name="login-name" id="login-name" placeholder="Write your username..." />
+				<br/>
+				<button id="login-btn">Login</button>
+			</div>
+			<br/>
+			<div id="register-section">
+				<label for="register-name">Or register as a new player:</label>
+				<br/>
+				<input type="text" name="register-name" id="register-name" placeholder="Write your new username..." />
+				<br/>
+				<button id="register-btn">Register</button>
+			</div>
+			<div id="menu-section" hidden>
+				<button id="join-btn" disabled="true">Join Game</button>
+				<br/><br/>
+				<button id="practice-btn">Practice Mode</button>
+				<br/><br/>
+				<button id="logout-btn">Log Out</button>
+			</div>
+		</div>
+		<div id="practice-screen" hidden>
+			<div id="practice-setup">
+				<div id="practice-choose-map" hidden>
+					<div id="select-map">
+						<h4>Select Map</h4>
+						<button id="select-map-prev" disabled="true"><</button>
+						<span id="select-map-label">Map Name</span>
+						<button id="select-map-next" disabled="true">></button>
+					</div>
+					<div id="preview-map">
+						<h4>Preview Map</h4>
+						<textarea id="preview-map-picture" rows="10" cols="60" disabled="true"></textarea>
+					</div>
+					<br/>
+					<div>
+						<button id="practice-back-from-map">Back</button>
+						<button id="practice-confirm-map">Next</button>
+					</div>
+				</div>
+				<div id="practice-choose-players" hidden>
+					<h4>Customize Players:</h4>
+					<div id="select-players"></div>
+					<br/>
+					<div>
+						<button id="practice-back-from-players">Back</button>
+						<button id="practice-confirm-players">Next</button>
+					</div>
+				</div>
+				<div id="practice-choose-units" hidden>
+					<h4>Choose Units</h4>
+					<div id="practice-choose-units-section"></div>
+					<div>
+						<button id="practice-back-from-units">Back</button>
+						<button id="practice-confirm-units">Next</button>
+					</div>
+				</div>
+				<div id="practice-choose-placements" hidden>
+					<h4>Place Units</h4>
+					<div id="practice-choose-placements-section">
+						
+					</div>
+					<br/>
+					<div>
+						<button id="practice-back-from-placements">Back</button>
+						<button id="practice-confirm-placements">Next</button>
+					</div>
+				</div>
+				<br/>
+				<button id="confirm-btn" hidden>Confirm</button>
+			</div>
+			<div id="practice-play" hidden>
+				
+			</div>
+			<div id="practice-result" hidden>
+				
+			</div>
+		</div>
+		<br/>
+		<textarea rows="3" cols="50" id="output">Loading...</textarea>
+		<script type="text/javascript" src="tools/namespace.js"></script>
+		<script type="text/javascript" src="tools/cors.js"></script>
+		<script type="text/javascript" src="tools/dom-cache.js"></script>
+		<script type="text/javascript" src="tools/debug.js"></script>
+		<script type="text/javascript" src="landing/login.js"></script>
+		<script type="text/javascript" src="landing/register.js"></script>
+		<script type="text/javascript" src="landing/logout.js"></script>
+		<script type="text/javascript" src="game/player.js"></script>
+		<script type="text/javascript" src="game/playerSession.js"></script>
+		<script type="text/javascript" src="game/maps.js"></script>
+		<script type="text/javascript" src="game/units.js"></script>
+		<script type="text/javascript" src="practice/setup/chooseMapSection.js"></script>
+		<script type="text/javascript" src="practice/setup/choosePlayerElement.js"></script>
+		<script type="text/javascript" src="practice/setup/choosePlayersSection.js"></script>
+		<script type="text/javascript" src="practice/setup/chooseUnitElement.js"></script>
+		<script type="text/javascript" src="practice/setup/chooseUnitsSection.js"></script>
+		<script type="text/javascript" src="practice/setup/placementGroup.js"></script>
+		<script type="text/javascript" src="practice/setup/placementUnitCounter.js"></script>
+		<script type="text/javascript" src="practice/setup/placementPlayerCounters.js"></script>
+		<script type="text/javascript" src="practice/setup/choosePlacementsSection.js"></script>
+		<script type="text/javascript" src="practice/setup/practiceSetup.js"></script>
+		<script type="text/javascript" src="practice/practiceScreen.js"></script>
+		<script type="text/javascript" src="client.js"></script>
+	</body>
+</html>

@@ -1,0 +1,8 @@
+{
+	"name": "Warrior",
+	"hp": 10,
+	"attack": 2,
+	"defense": 0,
+	"moves": "move, fortify",
+	"formations": ["wall", "wedge", "circle"]
+}

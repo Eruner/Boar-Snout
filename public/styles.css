@@ -1,0 +1,23 @@
+table {
+    border-collapse: collapse;
+}
+
+table, td, th {
+    border: 1px solid black;
+}
+.cell{
+	width: 24px;
+	height: 24px;
+}
+.cell-red{
+	background-color: #ff8282;
+}
+.cell-blue{
+	background-color: #82b6ff;
+}
+.cell-green{
+	background-color: #abff82;
+}
+.cell-yellow{
+	background-color: #f8ff82;
+}

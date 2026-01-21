@@ -1,0 +1,9 @@
+{
+	"name": "Leader",
+	"hp": 10,
+	"attack": 3,
+	"defense": 1,
+	"move": 4,
+	"moves": "move, fortify",
+	"formations": ["wall", "wedge", "circle"]
+}
